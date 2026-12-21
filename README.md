@@ -7,7 +7,7 @@ Reveal the current file in VS Code Explorer only when you ask for it.
 
 This extension keeps the file tree quiet by disabling `explorer.autoReveal`, then adds a manual **Reveal Active File in Explorer** action with a target icon.
 
-> Requires VS Code v1.85 or newer.
+> Requires VS Code v1.100 or newer.
 
 ## Why
 
