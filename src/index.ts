@@ -1,4 +1,8 @@
-import type { ExtensionContext, Tab, Uri } from 'vscode';
+import type {
+  ExtensionContext,
+  Tab,
+  Uri,
+} from 'vscode';
 import {
   commands,
   ConfigurationTarget,
