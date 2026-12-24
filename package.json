@@ -97,7 +97,7 @@
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@rhapsodic/eslint-config": "^7.0.0",
-    "@types/node": "^22.10.0",
+    "@types/node": "^26.6.12",
     "@types/vscode": "1.100.0",
     "@vscode/vsce": "^4.1.1",
     "bumpp": "^12.3.0",
